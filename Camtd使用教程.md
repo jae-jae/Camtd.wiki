@@ -24,9 +24,24 @@ Camtd依赖于Aria2，这就意味着安装Camtd这个插件后，你的Chrome�
 
 ## 如何配置Camtd
 一切准备就绪后，就可以使用Camtd了，Camtd默认的配置应该就可以正常工作了，如果工作不正常，请检查2个地方的配置，看下图演示,主要是要正确配置Aria2的RPC链接地址：
+
 ![setting.gif](https://cdn.rawgit.com/jae-jae/_resources/master/setting.gif)
-第一处配置：
+
+- 第一处配置：
+
 ![dfasdfdf232.png](https://cdn.rawgit.com/jae-jae/_resources/master/dfasdfdf232.png)
-第二处配置：
+
+- 第二处配置：
+
 ![xxxe3333.png](https://cdn.rawgit.com/jae-jae/_resources/master/xxxe3333.png)
+
+## 如何满速下载百度网盘文件
+百度网盘大文件默认是需要下载云盘客户端才可以下载的，但是可以使用油猴子脚本破解大文件下载问题，从而直接用浏览器下载大文件，推荐使用我的另一个开源项目Userscript+:[https://github.com/jae-jae/Userscript-Plus](https://github.com/jae-jae/Userscript-Plus) ,来寻找破解脚本，这里推荐一个我正在使用的破解脚本：[https://github.com/syhyz1990/baiduyun](https://github.com/syhyz1990/baiduyun) ,使用Tampermonkey安装好这个脚本后，打开百度云盘文件分享页面就多了个按钮，如图：
+
+![tfdd212231xx.png](https://cdn.rawgit.com/jae-jae/_resources/master/tfdd212231xx.png)
+
+点击这个按钮就可以直接下载大文件了，默认你可能会发现Camtd下载百度网盘的文件速度会很慢，那是因为线程数设置的太少了，把线程数调到最高，就可以满速下载了，速度可以打包几M/S，看下图演示：
+
+![pan.gif](https://cdn.rawgit.com/jae-jae/_resources/master/pan.gif)
+
 
