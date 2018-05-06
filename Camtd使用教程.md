@@ -23,5 +23,10 @@ Camtd依赖于Aria2，这就意味着安装Camtd这个插件后，你的Chrome�
 2. 从Github releases 获取crx文件: [https://github.com/jae-jae/Camtd/releases](https://github.com/jae-jae/Camtd/releases)
 
 ## 如何配置Camtd
-一切准备就绪后，就可以使用Camtd了，Camtd默认的配置应该就可以正常工作了，如果工作不正常，请检查2个地方的配置，看下图演示：
+一切准备就绪后，就可以使用Camtd了，Camtd默认的配置应该就可以正常工作了，如果工作不正常，请检查2个地方的配置，看下图演示,主要是要正确配置Aria2的RPC链接地址：
 ![setting.gif](https://cdn.rawgit.com/jae-jae/_resources/master/setting.gif)
+第一处配置：
+![dfasdfdf232.png](https://cdn.rawgit.com/jae-jae/_resources/master/dfasdfdf232.png)
+第二处配置：
+![xxxe3333.png](https://cdn.rawgit.com/jae-jae/_resources/master/xxxe3333.png)
+
