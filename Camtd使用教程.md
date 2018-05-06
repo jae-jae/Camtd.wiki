@@ -40,8 +40,20 @@ Camtd依赖于Aria2，这就意味着安装Camtd这个插件后，你的Chrome�
 
 ![tfdd212231xx.png](https://cdn.rawgit.com/jae-jae/_resources/master/tfdd212231xx.png)
 
-点击这个按钮就可以直接下载大文件了，默认你可能会发现Camtd下载百度网盘的文件速度会很慢，那是因为线程数设置的太少了，把线程数调到最高，就可以满速下载了，速度可以打包几M/S，看下图演示：
+点击这个按钮就可以直接下载大文件了，默认你可能会发现Camtd下载百度网盘的文件速度会很慢，那是因为线程数设置的太少了，把线程数调到最高，就可以满速下载了，速度可以达到几M/S，看下图演示：
 
 ![pan.gif](https://cdn.rawgit.com/jae-jae/_resources/master/pan.gif)
 
+## 可以只使用Camtd下载管理器，不拦截Chrome的默认下载行为吗
+可以的，**Camtd下载管理器**和**拦截Chrome的默认下载行为**是两个独立的功能，如果不想拦截Chrome的默认下载行为，可以在插件的设置界面关闭拦截功能，如图：
 
+![rrrr222xxxxx.png](https://cdn.rawgit.com/jae-jae/_resources/master/rrrr222xxxxx.png)
+
+关闭拦截后有2种方式添加下载任务到Aria2:
+ 1. 点击Camtd界面上的**新建**按钮，新建下载任务，如图：
+
+![vvvv3333ddd.png](https://cdn.rawgit.com/jae-jae/_resources/master/vvvv3333ddd.png)
+
+ 2. 在页面的下载链接上点击鼠标右键，选择`Send to Aria2`,就可以快捷的发送下载任务到Aria2去下载了，如图：
+
+![yyyy5555fvf.png](https://cdn.rawgit.com/jae-jae/_resources/master/yyyy5555fvf.png)
