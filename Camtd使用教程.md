@@ -1,3 +1,3 @@
-# Camtd是什么
+## Camtd是什么
 Camtd是一款Chrome多线程下载管理器扩展，可以接管Chrome的默认下载行为，成为Chrome的默认下载器。
 Camtd依赖于Aria2，这就意味着安装Camtd这个插件后，你的Chrome就拥有了：自由调节下载线程数，自定义下载速度限制，设置下载代理，自定义下载的Http头，可下载FTP/SFTP文件，支持磁力链接下载，支持BT种子下载，支持Matelink下载等等强大下载功能。
