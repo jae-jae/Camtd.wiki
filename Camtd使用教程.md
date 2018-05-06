@@ -78,3 +78,6 @@ split=5
  2. 在页面的下载链接上点击鼠标右键，选择`Send to Aria2`,就可以快捷的发送下载任务到Aria2去下载了，如图：
 
 ![yyyy5555fvf.png](https://cdn.rawgit.com/jae-jae/_resources/master/yyyy5555fvf.png)
+
+## Aria2可以不安装在本机，安装到服务器上可以吗
+可以的，**Camtd下载管理器**与**Aria2**可以安装在不同的机器上，只需要在Camtd中配置Aria2 PRC地址为远程地址即可，如：http://xxxx.com:6800/jsonrpc
