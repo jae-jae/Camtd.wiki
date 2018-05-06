@@ -35,6 +35,27 @@ Camtd依赖于Aria2，这就意味着安装Camtd这个插件后，你的Chrome�
 
 ![xxxe3333.png](https://cdn.rawgit.com/jae-jae/_resources/master/xxxe3333.png)
 
+## 下载速度太慢
+排除是网速的原因，下载速度太慢那就是因为线程数太少，调高线程数，就可以达到满速下载的状态，调线程数就2种方式：
+1. 选中下载任务，暂停下载任务，然后进去任务详情点击设置按钮，把任务线程数调高，然后继续下载任务，看下图演示：
+
+![pan.gif](https://cdn.rawgit.com/jae-jae/_resources/master/pan.gif)
+
+2. 如果你觉得每次暂停任务手动调节下载线程数麻烦的话，也可以全局将默认的Aria2配置的线程数调高，修改Aria2配置文件（如果你是通过配置文件来启动aria2的话）,主要是下面几个参数：
+```
+# 同一服务器连接数, 添加时可指定, 默认:1
+max-connection-per-server=5
+# 最小文件分片大小, 添加时可指定, 取值范围 1M -1024M, 默认:20M
+# 假定 size=10M, 文件为 20MiB 则使用两个来源下载; 文件为 15MiB 则使用一个来源下载
+min-split-size=10M
+# 单个任务最大线程数, 添加时可指定, 默认:5
+split=5
+# 整体下载速度限制, 运行时可修改, 默认:0
+#max-overall-download-limit=0
+# 单个任务下载速度限制, 默认:0
+#max-download-limit=0
+```
+
 ## 如何满速下载百度网盘文件
 百度网盘大文件默认是需要下载云盘客户端才可以下载的，但是可以使用油猴子脚本破解大文件下载问题，从而直接用浏览器下载大文件，推荐使用我的另一个开源项目Userscript+:[https://github.com/jae-jae/Userscript-Plus](https://github.com/jae-jae/Userscript-Plus) ,来寻找破解脚本，这里推荐一个我正在使用的破解脚本：[https://github.com/syhyz1990/baiduyun](https://github.com/syhyz1990/baiduyun) ,使用Tampermonkey安装好这个脚本后，打开百度云盘文件分享页面就多了个按钮，如图：
 
