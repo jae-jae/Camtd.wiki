@@ -1,5 +1,6 @@
 ## Camtd是什么
 Camtd是一款Chrome多线程下载管理器扩展，可以接管Chrome的默认下载行为，成为Chrome的默认下载器。
+
 Camtd依赖于Aria2，这就意味着安装Camtd这个插件后，你的Chrome就拥有了：自由调节下载线程数，自定义下载速度限制，设置下载代理，自定义下载的Http头，可下载FTP/SFTP文件，支持磁力链接下载，支持BT种子下载，支持Matelink下载等等强大下载功能。
 
 ## 如何安装Camtd
@@ -8,8 +9,11 @@ Camtd依赖于Aria2，这就意味着安装Camtd这个插件后，你的Chrome�
 
 ### 2. 启动Aria2
 安装好Aria2后，还需要启动Aria2服务，最简单的方式是在命令行执行命令:
+
 `aria2c --enable-rpc --rpc-listen-all=true --rpc-allow-origin-all`
+
 验证是否启动成功的方法是访问链接：[http://localhost:6800/jsonrpc?jsoncallback=1](http://localhost:6800/jsonrpc?jsoncallback=1) ,如果可以正常访问，说明Aria2服务启动成功了。
+
 这种方式启动Aria2后，每次电脑开机都不要重新执行启动命令，有点麻烦，Aria2是可以设置成开机启动的，具体方法也请自行百度。
 
 ### 3. 安装Camtd
