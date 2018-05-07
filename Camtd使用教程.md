@@ -84,4 +84,5 @@ split=5
 
 ## 文件下载完成后，如何打开下载文件夹
 ![](https://raw.githubusercontent.com/jae-jae/_resources/master/dddd21122.png)
+
 下载完成后浏览器会弹出一个notice提示下载完成，点击那个提示就会打开下载文件夹，目前只能做到打开浏览器的默认下载文件夹，还没办法打开用户设置的Aria2的下载文件夹，还没找到可以打开自定义文件夹的Chrome API，如果你知道那个API可以实现打开任意文件夹的话，欢迎向我提供。
