@@ -1,5 +1,3 @@
-[TOC]
-
 ## Camtd是什么
 Camtd是一款Chrome多线程下载管理器扩展，可以接管Chrome的默认下载行为，成为Chrome的默认下载器。
 
@@ -83,3 +81,7 @@ split=5
 
 ## Aria2可以不安装在本机，安装到服务器上可以吗
 可以的，**Camtd下载管理器**与**Aria2**可以安装在不同的机器上，比喻你可以把Aria2安装到你的网站服务器上，只需要在Camtd中配置Aria2 PRC地址为远程地址即可，如：http://xxxx.com:6800/jsonrpc ,这样配置后，下载任务就会推送到远程服务器上去下载。
+
+## 文件下载完成后，如何打开下载文件夹
+![](https://raw.githubusercontent.com/jae-jae/_resources/master/dddd21122.png)
+下载完成后浏览器会弹出一个notice提示下载完成，点击那个提示就会打开下载文件夹，目前只能做到打开浏览器的默认下载文件夹，还没办法打开用户设置的Aria2的下载文件夹，还没找到可以打开自定义文件夹的Chrome API，如果你知道那个API可以实现打开任意文件夹的话，欢迎向我提供。
