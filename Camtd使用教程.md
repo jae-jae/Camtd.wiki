@@ -1,3 +1,5 @@
+[TOC]
+
 ## Camtd是什么
 Camtd是一款Chrome多线程下载管理器扩展，可以接管Chrome的默认下载行为，成为Chrome的默认下载器。
 
