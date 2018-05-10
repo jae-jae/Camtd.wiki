@@ -1,0 +1,1 @@
+- [https://github.com/jae-jae/Camtd/wiki/Camtd%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B#%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85camtd](如何安装Camtd)
