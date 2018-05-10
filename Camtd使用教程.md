@@ -90,7 +90,7 @@ split=5
 
 ## 下载拦截过滤：黑名单、白名单
 ![](https://raw.githubusercontent.com/jae-jae/_resources/master/dsfadsf22.png)
-下载拦截过滤功能可以让你自定义那些链接拦截发送到Aria2去下载那些链接不拦截使用Chrome默认下载器下载。
+下载拦截过滤功能可以让你自定义那些链接拦截发送到Aria2去下载,那些链接不拦截使用Chrome默认下载器下载。
 分网址黑名单和白名单，同时只能启用一种：
 ### 黑名单
 黑名单内的网址下载将不会被Camtd拦截到Aria2,将会使用Chrome默认下载器下载。
