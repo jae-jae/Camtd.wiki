@@ -106,10 +106,34 @@ split=5
 
 以黑名单为例，用百度网盘来讲解：
 
-百度网盘的网页地址为：`https://pan.baidu.com/`
+百度网盘的网页地址有下面2种：
+- `https://pan.baidu.com/`
+- `https://yun.baidu.com/`
 
 假设百度网盘的文件下载链接有下面几种形式:
 - `https://down.pcs.baidu.com/file/06ac461.....`
 - `https://d1.pcs.baidu.com/file/06ac461.....`
 - `https://d2.pcs.baidu.com/file/06ac461.....`
+
+#### 情景一: 完全不拦截某个网页内的所有下载链接
+你不想Camtd拦截百度网盘网页内的任何下载行为,黑名单规则如下:
+```
+pan.baidu.com
+yun.baidu.com
+```
+#### 情景二：不拦截某个网页内的某几种形式的下载链接
+你不想Camtd拦截`https://down.pcs.baidu.com/file/06ac461.....`这种形式的下载链接，但拦截另外2中形式的下载链接，黑名单规则如下：
+```
+down.pcs.baidu.com
+```
+
+如果你不想拦截下载链接中的后2种形式的链接，只想拦截第1种形式的下载链接，黑名单规则如下：
+```
+d1.pcs.baidu.com
+d2.pcs.baidu.com
+```
+如果你熟悉正则表达式的话，还可以做到更精准的控制：
+```
+https:\/\/d\d.pcs.baidu.com\/file\/
+```
 
