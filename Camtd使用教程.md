@@ -87,3 +87,16 @@ split=5
 ![](https://raw.githubusercontent.com/jae-jae/_resources/master/dddd21122.png)
 
 下载完成后浏览器会弹出一个notice提示下载完成，点击那个提示就会打开下载文件夹，目前只能做到打开浏览器的默认下载文件夹，还没办法打开用户设置的Aria2的下载文件夹，还没找到可以打开自定义文件夹的Chrome API，如果你知道那个API可以实现打开任意文件夹的话，欢迎向我提供。
+
+## 下载拦截过滤：黑名单、白名单
+![](https://raw.githubusercontent.com/jae-jae/_resources/master/dsfadsf22.png)
+下载拦截过滤功能可以让你自定义那些链接拦截发送到Aria2去下载那些链接不拦截使用Chrome默认下载器下载。
+分网址黑名单和白名单，同时只能启用一种：
+### 黑名单
+黑名单内的网址下载将不会被Camtd拦截到Aria2,将会使用Chrome默认下载器下载。
+
+### 白名单
+只有白名单内的网址下载才会被Camtd拦截到Aria2，其它网址会使用Chrome默认下载器下载。
+
+以黑名单为例：
+
