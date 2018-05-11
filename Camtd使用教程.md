@@ -67,6 +67,10 @@ split=5
 > 如果怕被百度云封号，可以先分享文件，然后在隐身模式下下载文件
 
 ![pan.gif](https://cdn.rawgit.com/jae-jae/_resources/master/pan.gif)
+
+Aria2默认单服务器最大连接数为16，这个连接数有点小，下图是我修改Aria2源码调到最大连接数之后重新手动编译后的效果：
+> 网上有手动编译Aria2的教程可自行学习: [Mac编译安装Aria2 – 突破百度网盘下载限速](https://www.easegamer.com/?p=483)
+
 ![](https://raw.githubusercontent.com/jae-jae/_resources/master/img/20180511112533.png)
 ![](https://raw.githubusercontent.com/jae-jae/_resources/master/img/20180511112621.png)
 
