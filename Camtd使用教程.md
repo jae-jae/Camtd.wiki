@@ -141,3 +141,12 @@ d2.pcs.baidu.com
 https:\/\/d\d.pcs.baidu.com\/file\/
 ```
 
+## Aria2开启了加密密钥(Auth认证)后，Camtd改如何配置
+如果你的Aria2配置中开启了加密秘钥，如下:
+```
+#设置加密的密钥
+rpc-secret=123456
+```
+Camtd配置如下图2处:
+
+![](https://raw.githubusercontent.com/jae-jae/_resources/master/img/20180511122831.png)
