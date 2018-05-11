@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/jae-jae/_resources/master/img/20180511112533.png)
+
 ## Camtd是什么
 Camtd是一款Chrome多线程下载管理器扩展，可以接管Chrome的默认下载行为，成为Chrome的默认下载器。
 
@@ -65,6 +67,8 @@ split=5
 > 如果怕被百度云封号，可以先分享文件，然后在隐身模式下下载文件
 
 ![pan.gif](https://cdn.rawgit.com/jae-jae/_resources/master/pan.gif)
+![](https://raw.githubusercontent.com/jae-jae/_resources/master/img/20180511112533.png)
+![](https://raw.githubusercontent.com/jae-jae/_resources/master/img/20180511112621.png)
 
 ## 可以只使用Camtd下载管理器，不拦截Chrome的默认下载行为吗
 可以的，**Camtd下载管理器**和**拦截Chrome的默认下载行为**是两个独立的功能，如果不想拦截Chrome的默认下载行为，可以在插件的设置界面关闭拦截功能，如图：
