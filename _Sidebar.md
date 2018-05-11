@@ -13,3 +13,5 @@
 - [文件下载完成后，如何打开下载文件夹](https://github.com/jae-jae/Camtd/wiki/Camtd%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B#%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD%E5%AE%8C%E6%88%90%E5%90%8E%E5%A6%82%E4%BD%95%E6%89%93%E5%BC%80%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6%E5%A4%B9)
 
 - [下载拦截过滤：黑名单、白名单](https://github.com/jae-jae/Camtd/wiki/Camtd%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B#%E4%B8%8B%E8%BD%BD%E6%8B%A6%E6%88%AA%E8%BF%87%E6%BB%A4%E9%BB%91%E5%90%8D%E5%8D%95%E7%99%BD%E5%90%8D%E5%8D%95)
+
+- [Aria2开启了加密密钥(Auth认证)后，Camtd改如何配置](https://github.com/jae-jae/Camtd/wiki/Camtd%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B#aria2%E5%BC%80%E5%90%AF%E4%BA%86%E5%8A%A0%E5%AF%86%E5%AF%86%E9%92%A5auth%E8%AE%A4%E8%AF%81%E5%90%8Ecamtd%E6%94%B9%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE)
